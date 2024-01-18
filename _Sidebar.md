@@ -5,7 +5,7 @@
 ---
 
 ### UI 구성안
-- [UI 구성안]()
+- [UI 구성안](https://www.figma.com/file/XIP5tx7xtjVC2uxAjEhjOj/Untitled?type=design&node-id=0%3A1&mode=design&t=mXOnSKzV9wS2apEW-1)
 ---
 
 ### 트러블 슈팅
